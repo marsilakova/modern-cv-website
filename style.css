@@ -318,29 +318,59 @@ height: auto;
 padding: 1.2rem;
 }
 
-/* Только для телефонов (экран до 768px) */
-@media (max-width: 768px) {
-  html, body {
-    max-width: 100%;
-    overflow-x: hidden;
+/* Единый фикс: две колонки на ноутбуке + аккуратный вид на телефоне */
+* {
+  box-sizing: border-box;
+}
+
+@media (min-width: 769px) {
+  body {
+    display: flex !important;
+    flex-direction: row !important;
+    margin: 0 !important;
   }
 
-  .sidebar, .nav-links, ul {
-    max-width: 100%;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 8px !important;
+  .sidebar {
+    width: 240px !important;
+    min-width: 240px !important;
+    position: sticky !important;
+    top: 0 !important;
+    height: 100vh !important;
   }
 
-  .main-content, .container, section {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding-left: 16px !important;
-    padding-right: 16px !important;
+  .main-content {
+    flex: 1 !important;
     margin-left: 0 !important;
-    margin-right: 0 !important;
+    width: calc(100% - 240px) !important;
   }
 }
+
+@media (max-width: 768px) {
+  body {
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  .sidebar {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .main-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+    padding: 16px !important;
+  }
+}
+
+
+  
+
+ 
+
 
 
 }
