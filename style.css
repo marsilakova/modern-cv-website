@@ -318,39 +318,8 @@ height: 120px;
 margin: -40px 1.5rem 2rem;
 }
  /* Исправление шапки и ширины на мобильных устройствах */
-* {
-  box-sizing: border-box;
-}
-
-html, body {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-@media (max-width: 768px) {
-  header, nav, .navbar, .nav-links, ul {
-    max-width: 100%;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 8px !important;
-    padding-left: 8px !important;
-    padding-right: 8px !important;
-  }
-
-  nav a, .nav-links a {
-    font-size: 0.9rem !important;
-    padding: 6px 10px !important;
-  }
-
-  .container, section, .hero, main {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding-left: 16px !important;
-    padding-right: 16px !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-  }
-}
+ 
+  
 /* Чтобы кнопка Dark Mode всегда помещалась в шапку на широком экране */
 header, nav, .navbar {
   display: flex;
