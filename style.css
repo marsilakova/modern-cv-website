@@ -351,5 +351,25 @@ html, body {
     margin-right: 0 !important;
   }
 }
+/* Чтобы кнопка Dark Mode всегда помещалась в шапку на широком экране */
+header, nav, .navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+  padding: 12px 20px;
+}
+
+.nav-links, nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#theme-toggle, .theme-toggle, button {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
 
 }
