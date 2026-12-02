@@ -340,5 +340,17 @@ header, nav, .navbar {
   flex-shrink: 0;
   white-space: nowrap;
 }
+/* Прижимаем левую панель к краю экрана на ноутбуке */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 100vw !important;
+  overflow-x: hidden !important;
+}
+
+aside, .sidebar, nav {
+  left: 0 !important;
+  margin-left: 0 !important;
+}
 
 }
